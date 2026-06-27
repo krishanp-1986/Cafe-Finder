@@ -1,0 +1,709 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		81338E382FEE5B00004FABA4 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E392FEE5B00004FABA4 /* DesignSystem */; };
+		81338E522FEE8000004FABA4 /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E512FEE8000004FABA4 /* ComposableArchitecture */; };
+		81338E542FEE9000004FABA4 /* ComposableArchitecture in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E512FEE8000004FABA4 /* ComposableArchitecture */; };
+		81338E562FEE9000004FABA4 /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E552FEE9000004FABA4 /* SnapshotTesting */; };
+		81338E572FEEA000004FABA4 /* Dependencies in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E582FEEA000004FABA4 /* Dependencies */; };
+		81338E592FEEA000004FABA4 /* CasePaths in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E642FEEA000004FABA4 /* CasePaths */; };
+		81338E5B2FEEA000004FABA4 /* PerceptionCore in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E5C2FEEA000004FABA4 /* PerceptionCore */; };
+		81338E5D2FEEA000004FABA4 /* Dependencies in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E582FEEA000004FABA4 /* Dependencies */; };
+		81338E612FEEA000004FABA4 /* CasePaths in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E642FEEA000004FABA4 /* CasePaths */; };
+		81338E622FEEA000004FABA4 /* PerceptionCore in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E5C2FEEA000004FABA4 /* PerceptionCore */; };
+		81338E632FEEA000004FABA4 /* DesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 81338E392FEE5B00004FABA4 /* DesignSystem */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81338E1A2FEE576B004FABA4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81338E022FEE5769004FABA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81338E092FEE5769004FABA4;
+			remoteInfo = "Cafe Finder";
+		};
+		81338E242FEE576B004FABA4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81338E022FEE5769004FABA4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81338E092FEE5769004FABA4;
+			remoteInfo = "Cafe Finder";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		81338E0A2FEE5769004FABA4 /* Cafe Finder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Cafe Finder.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81338E192FEE576B004FABA4 /* Cafe FinderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cafe FinderTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81338E232FEE576B004FABA4 /* Cafe FinderUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Cafe FinderUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		81338E0C2FEE5769004FABA4 /* Cafe Finder */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cafe Finder";
+			sourceTree = "<group>";
+		};
+		81338E1C2FEE576B004FABA4 /* Cafe FinderTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cafe FinderTests";
+			sourceTree = "<group>";
+		};
+		81338E262FEE576B004FABA4 /* Cafe FinderUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Cafe FinderUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81338E072FEE5769004FABA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81338E382FEE5B00004FABA4 /* DesignSystem in Frameworks */,
+				81338E522FEE8000004FABA4 /* ComposableArchitecture in Frameworks */,
+				81338E572FEEA000004FABA4 /* Dependencies in Frameworks */,
+				81338E592FEEA000004FABA4 /* CasePaths in Frameworks */,
+				81338E5B2FEEA000004FABA4 /* PerceptionCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E162FEE576B004FABA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81338E542FEE9000004FABA4 /* ComposableArchitecture in Frameworks */,
+				81338E562FEE9000004FABA4 /* SnapshotTesting in Frameworks */,
+				81338E5D2FEEA000004FABA4 /* Dependencies in Frameworks */,
+				81338E612FEEA000004FABA4 /* CasePaths in Frameworks */,
+				81338E622FEEA000004FABA4 /* PerceptionCore in Frameworks */,
+				81338E632FEEA000004FABA4 /* DesignSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E202FEE576B004FABA4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		81338E012FEE5769004FABA4 = {
+			isa = PBXGroup;
+			children = (
+				81338E0C2FEE5769004FABA4 /* Cafe Finder */,
+				81338E1C2FEE576B004FABA4 /* Cafe FinderTests */,
+				81338E262FEE576B004FABA4 /* Cafe FinderUITests */,
+				81338E0B2FEE5769004FABA4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81338E0B2FEE5769004FABA4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81338E0A2FEE5769004FABA4 /* Cafe Finder.app */,
+				81338E192FEE576B004FABA4 /* Cafe FinderTests.xctest */,
+				81338E232FEE576B004FABA4 /* Cafe FinderUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81338E092FEE5769004FABA4 /* Cafe Finder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81338E2D2FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe Finder" */;
+			buildPhases = (
+				81338E062FEE5769004FABA4 /* Sources */,
+				81338E072FEE5769004FABA4 /* Frameworks */,
+				81338E082FEE5769004FABA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				81338E0C2FEE5769004FABA4 /* Cafe Finder */,
+			);
+			name = "Cafe Finder";
+			packageProductDependencies = (
+				81338E392FEE5B00004FABA4 /* DesignSystem */,
+				81338E512FEE8000004FABA4 /* ComposableArchitecture */,
+				81338E582FEEA000004FABA4 /* Dependencies */,
+				81338E642FEEA000004FABA4 /* CasePaths */,
+				81338E5C2FEEA000004FABA4 /* PerceptionCore */,
+			);
+			productName = "Cafe Finder";
+			productReference = 81338E0A2FEE5769004FABA4 /* Cafe Finder.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81338E182FEE576B004FABA4 /* Cafe FinderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81338E302FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe FinderTests" */;
+			buildPhases = (
+				81338E152FEE576B004FABA4 /* Sources */,
+				81338E162FEE576B004FABA4 /* Frameworks */,
+				81338E172FEE576B004FABA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81338E1B2FEE576B004FABA4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				81338E1C2FEE576B004FABA4 /* Cafe FinderTests */,
+			);
+			name = "Cafe FinderTests";
+			packageProductDependencies = (
+				81338E512FEE8000004FABA4 /* ComposableArchitecture */,
+				81338E552FEE9000004FABA4 /* SnapshotTesting */,
+				81338E582FEEA000004FABA4 /* Dependencies */,
+				81338E642FEEA000004FABA4 /* CasePaths */,
+				81338E5C2FEEA000004FABA4 /* PerceptionCore */,
+				81338E392FEE5B00004FABA4 /* DesignSystem */,
+			);
+			productName = "Cafe FinderTests";
+			productReference = 81338E192FEE576B004FABA4 /* Cafe FinderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		81338E222FEE576B004FABA4 /* Cafe FinderUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81338E332FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe FinderUITests" */;
+			buildPhases = (
+				81338E1F2FEE576B004FABA4 /* Sources */,
+				81338E202FEE576B004FABA4 /* Frameworks */,
+				81338E212FEE576B004FABA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81338E252FEE576B004FABA4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				81338E262FEE576B004FABA4 /* Cafe FinderUITests */,
+			);
+			name = "Cafe FinderUITests";
+			packageProductDependencies = (
+			);
+			productName = "Cafe FinderUITests";
+			productReference = 81338E232FEE576B004FABA4 /* Cafe FinderUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81338E022FEE5769004FABA4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					81338E092FEE5769004FABA4 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					81338E182FEE576B004FABA4 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 81338E092FEE5769004FABA4;
+					};
+					81338E222FEE576B004FABA4 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 81338E092FEE5769004FABA4;
+					};
+				};
+			};
+			buildConfigurationList = 81338E052FEE5769004FABA4 /* Build configuration list for PBXProject "Cafe Finder" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 81338E012FEE5769004FABA4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				81338E372FEE5AC9004FABA4 /* XCRemoteSwiftPackageReference "Design-System" */,
+				81338E502FEE8000004FABA4 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */,
+				81338E532FEE9000004FABA4 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */,
+				81338E5E2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-dependencies" */,
+				81338E5F2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-case-paths" */,
+				81338E602FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-perception" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81338E0B2FEE5769004FABA4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81338E092FEE5769004FABA4 /* Cafe Finder */,
+				81338E182FEE576B004FABA4 /* Cafe FinderTests */,
+				81338E222FEE576B004FABA4 /* Cafe FinderUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81338E082FEE5769004FABA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E172FEE576B004FABA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E212FEE576B004FABA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81338E062FEE5769004FABA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E152FEE576B004FABA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81338E1F2FEE576B004FABA4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		81338E1B2FEE576B004FABA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81338E092FEE5769004FABA4 /* Cafe Finder */;
+			targetProxy = 81338E1A2FEE576B004FABA4 /* PBXContainerItemProxy */;
+		};
+		81338E252FEE576B004FABA4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81338E092FEE5769004FABA4 /* Cafe Finder */;
+			targetProxy = 81338E242FEE576B004FABA4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		81338E2B2FEE576B004FABA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		81338E2C2FEE576B004FABA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		81338E2E2FEE576B004FABA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				GOOGLE_PLACES_API_KEY = AIzaSyBrcEtc7KuNPz8NB8uBOzYVu43JgLQoUOY;
+				INFOPLIST_FILE = "Cafe Finder/GooglePlaces-Info.plist";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Cafe Finder uses your location to show nearby cafes on the map.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-Finder";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81338E2F2FEE576B004FABA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				GOOGLE_PLACES_API_KEY = AIzaSyBrcEtc7KuNPz8NB8uBOzYVu43JgLQoUOY;
+				INFOPLIST_FILE = "Cafe Finder/GooglePlaces-Info.plist";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Cafe Finder uses your location to show nearby cafes on the map.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-Finder";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		81338E312FEE576B004FABA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-FinderTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cafe Finder.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cafe Finder";
+			};
+			name = Debug;
+		};
+		81338E322FEE576B004FABA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-FinderTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Cafe Finder.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Cafe Finder";
+			};
+			name = Release;
+		};
+		81338E342FEE576B004FABA4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-FinderUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Cafe Finder";
+			};
+			name = Debug;
+		};
+		81338E352FEE576B004FABA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "krish-harini.com.Cafe-FinderUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Cafe Finder";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81338E052FEE5769004FABA4 /* Build configuration list for PBXProject "Cafe Finder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81338E2B2FEE576B004FABA4 /* Debug */,
+				81338E2C2FEE576B004FABA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81338E2D2FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe Finder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81338E2E2FEE576B004FABA4 /* Debug */,
+				81338E2F2FEE576B004FABA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81338E302FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe FinderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81338E312FEE576B004FABA4 /* Debug */,
+				81338E322FEE576B004FABA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81338E332FEE576B004FABA4 /* Build configuration list for PBXNativeTarget "Cafe FinderUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81338E342FEE576B004FABA4 /* Debug */,
+				81338E352FEE576B004FABA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		81338E372FEE5AC9004FABA4 /* XCRemoteSwiftPackageReference "Design-System" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/krishanp-1986/Design-System";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		81338E502FEE8000004FABA4 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.19.0;
+			};
+		};
+		81338E532FEE9000004FABA4 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-snapshot-testing";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.17.0;
+			};
+		};
+		81338E5E2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-dependencies" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-dependencies";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.14.0;
+			};
+		};
+		81338E5F2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-case-paths" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-case-paths";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.8.0;
+			};
+		};
+		81338E602FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-perception" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-perception";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		81338E392FEE5B00004FABA4 /* DesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E372FEE5AC9004FABA4 /* XCRemoteSwiftPackageReference "Design-System" */;
+			productName = DesignSystem;
+		};
+		81338E512FEE8000004FABA4 /* ComposableArchitecture */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E502FEE8000004FABA4 /* XCRemoteSwiftPackageReference "swift-composable-architecture" */;
+			productName = ComposableArchitecture;
+		};
+		81338E552FEE9000004FABA4 /* SnapshotTesting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E532FEE9000004FABA4 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */;
+			productName = SnapshotTesting;
+		};
+		81338E582FEEA000004FABA4 /* Dependencies */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E5E2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-dependencies" */;
+			productName = Dependencies;
+		};
+		81338E5C2FEEA000004FABA4 /* PerceptionCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E602FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-perception" */;
+			productName = PerceptionCore;
+		};
+		81338E642FEEA000004FABA4 /* CasePaths */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81338E5F2FEEA000004FABA4 /* XCRemoteSwiftPackageReference "swift-case-paths" */;
+			productName = CasePaths;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 81338E022FEE5769004FABA4 /* Project object */;
+}

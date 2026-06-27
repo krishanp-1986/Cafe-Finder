@@ -1,0 +1,57 @@
+{
+  "configurations" : [
+    {
+      "id" : "A1B2C3D4-E5F6-7890-ABCD-EF1234567890",
+      "name" : "Default",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Cafe Finder.xcodeproj",
+      "identifier" : "81338E092FEE5769004FABA4",
+      "name" : "Cafe Finder"
+    }
+  },
+  "testTargets" : [
+    {
+      "enabled" : true,
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:Cafe Finder.xcodeproj",
+        "identifier" : "81338E182FEE576B004FABA4",
+        "name" : "Cafe FinderTests"
+      }
+    },
+    {
+      "enabled" : true,
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:Cafe Finder.xcodeproj",
+        "identifier" : "81338E222FEE576B004FABA4",
+        "name" : "Cafe FinderUITests"
+      }
+    },
+    {
+      "enabled" : true,
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:DesignSystem",
+        "identifier" : "DesignSystemTests",
+        "name" : "DesignSystemTests"
+      }
+    },
+    {
+      "enabled" : true,
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:DesignSystem",
+        "identifier" : "DesignSystemSnapshotTests",
+        "name" : "DesignSystemSnapshotTests"
+      }
+    }
+  ],
+  "version" : 1
+}
